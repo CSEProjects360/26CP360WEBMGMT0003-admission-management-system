@@ -1,0 +1,13 @@
+{
+  "name": "student-factory/admission-management-system-backend",
+  "description": "Admission Management System Laravel API backend",
+  "type": "project",
+  "require": {
+    "php": ">=8.2"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/"
+    }
+  }
+}

@@ -1,0 +1,501 @@
+{
+  "admin": {
+    "email": "admin@example.com",
+    "password": "Admin@123",
+    "displayName": "System Admin",
+    "role": "admin"
+  },
+  "categories": [
+    "Admission Learners",
+    "Admission Instructors",
+    "Admission Course Batches",
+    "Admission Assessments",
+    "Admission Fee Ledgers"
+  ],
+  "departments": [
+    "Academic Admin",
+    "Teacher",
+    "Student Coordinator",
+    "Account Clerk"
+  ],
+  "records": [
+    {
+      "title": "Admission Semester Enrollment File",
+      "description": "Learner Code: AL-2026-0001 | Name: Aarav Sharma | Category: Admission Operations | Owner Name: Aarav Sharma",
+      "status": "Active"
+    },
+    {
+      "title": "Admission Scholarship Review List",
+      "description": "Learner Code: AL-2026-0002 | Name: Diya Patel | Category: Admission Service | Owner Name: Diya Patel",
+      "status": "Pending Review"
+    },
+    {
+      "title": "Admission Certificate Issue Queue",
+      "description": "Learner Code: AL-2026-0003 | Name: Rohan Mehta | Category: Admission Review | Owner Name: Rohan Mehta",
+      "status": "Approved"
+    },
+    {
+      "title": "Admission Class 10 Science Batch",
+      "description": "Learner Code: AL-2026-0004 | Name: Ananya Rao | Category: Admission Support | Owner Name: Ananya Rao",
+      "status": "In Progress"
+    },
+    {
+      "title": "Admission Semester Enrollment File",
+      "description": "Learner Code: AL-2026-0005 | Name: Kabir Singh | Category: Admission Operations | Owner Name: Kabir Singh",
+      "status": "Closed"
+    },
+    {
+      "title": "Admission Scholarship Review List",
+      "description": "Learner Code: AL-2026-0006 | Name: Isha Nair | Category: Admission Service | Owner Name: Isha Nair",
+      "status": "Escalated"
+    },
+    {
+      "title": "Admission Certificate Issue Queue",
+      "description": "Learner Code: AL-2026-0007 | Name: Arjun Verma | Category: Admission Review | Owner Name: Arjun Verma",
+      "status": "Active"
+    },
+    {
+      "title": "Admission Class 10 Science Batch",
+      "description": "Learner Code: AL-2026-0008 | Name: Meera Iyer | Category: Admission Support | Owner Name: Meera Iyer",
+      "status": "Pending Review"
+    },
+    {
+      "title": "Admission Semester Enrollment File",
+      "description": "Learner Code: AL-2026-0009 | Name: Vivaan Joshi | Category: Admission Operations | Owner Name: Vivaan Joshi",
+      "status": "Approved"
+    },
+    {
+      "title": "Admission Scholarship Review List",
+      "description": "Learner Code: AL-2026-0010 | Name: Sara Khan | Category: Admission Service | Owner Name: Sara Khan",
+      "status": "In Progress"
+    }
+  ],
+  "transactions": [
+    {
+      "type": "Enroll Learner",
+      "amount": 100,
+      "note": "Enroll Learner for admission management with clear steps, ownership, and audit-ready status updates."
+    },
+    {
+      "type": "Record Attendance",
+      "amount": 200,
+      "note": "Record Attendance for admission management with clear steps, ownership, and audit-ready status updates."
+    },
+    {
+      "type": "Publish Academic Report",
+      "amount": 300,
+      "note": "Publish Academic Report for admission management with clear steps, ownership, and audit-ready status updates."
+    }
+  ],
+  "domainEntities": [
+    {
+      "name": "AdmissionLearner",
+      "plural": "Admission Learners",
+      "route": "/admission-learners",
+      "seed": [
+        {
+          "learnerCode": "AL-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Admission Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "rollNo": "AL-2026-0001",
+          "className": "Class 8-A",
+          "guardianName": "Aarav Sharma",
+          "title": "Admission Semester Enrollment File"
+        },
+        {
+          "learnerCode": "AL-2026-0002",
+          "name": "Diya Patel",
+          "category": "Admission Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "rollNo": "AL-2026-0002",
+          "className": "Class 9-B",
+          "guardianName": "Diya Patel",
+          "title": "Admission Scholarship Review List"
+        },
+        {
+          "learnerCode": "AL-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Admission Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "rollNo": "AL-2026-0003",
+          "className": "Batch 2026",
+          "guardianName": "Rohan Mehta",
+          "title": "Admission Certificate Issue Queue"
+        },
+        {
+          "learnerCode": "AL-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Admission Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "rollNo": "AL-2026-0004",
+          "className": "Grade 10-C",
+          "guardianName": "Ananya Rao",
+          "title": "Admission Class 10 Science Batch"
+        },
+        {
+          "learnerCode": "AL-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Admission Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "rollNo": "AL-2026-0005",
+          "className": "Class 8-A",
+          "guardianName": "Kabir Singh",
+          "title": "Admission Semester Enrollment File"
+        },
+        {
+          "learnerCode": "AL-2026-0006",
+          "name": "Isha Nair",
+          "category": "Admission Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "rollNo": "AL-2026-0006",
+          "className": "Class 9-B",
+          "guardianName": "Isha Nair",
+          "title": "Admission Scholarship Review List"
+        },
+        {
+          "learnerCode": "AL-2026-0007",
+          "name": "Arjun Verma",
+          "category": "Admission Review",
+          "ownerName": "Arjun Verma",
+          "status": "Active",
+          "rollNo": "AL-2026-0007",
+          "className": "Batch 2026",
+          "guardianName": "Arjun Verma",
+          "title": "Admission Certificate Issue Queue"
+        },
+        {
+          "learnerCode": "AL-2026-0008",
+          "name": "Meera Iyer",
+          "category": "Admission Support",
+          "ownerName": "Meera Iyer",
+          "status": "Pending Review",
+          "rollNo": "AL-2026-0008",
+          "className": "Grade 10-C",
+          "guardianName": "Meera Iyer",
+          "title": "Admission Class 10 Science Batch"
+        },
+        {
+          "learnerCode": "AL-2026-0009",
+          "name": "Vivaan Joshi",
+          "category": "Admission Operations",
+          "ownerName": "Vivaan Joshi",
+          "status": "Approved",
+          "rollNo": "AL-2026-0009",
+          "className": "Class 8-A",
+          "guardianName": "Vivaan Joshi",
+          "title": "Admission Semester Enrollment File"
+        },
+        {
+          "learnerCode": "AL-2026-0010",
+          "name": "Sara Khan",
+          "category": "Admission Service",
+          "ownerName": "Sara Khan",
+          "status": "In Progress",
+          "rollNo": "AL-2026-0010",
+          "className": "Class 9-B",
+          "guardianName": "Sara Khan",
+          "title": "Admission Scholarship Review List"
+        }
+      ]
+    },
+    {
+      "name": "AdmissionInstructor",
+      "plural": "Admission Instructors",
+      "route": "/admission-instructors",
+      "seed": [
+        {
+          "instructorCode": "AI-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Admission Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "employeeNo": "AI-2026-0001",
+          "subject": "Northstar Operations Admission Instructor",
+          "department": "Admission Operations",
+          "title": "Admission Semester Enrollment File"
+        },
+        {
+          "instructorCode": "AI-2026-0002",
+          "name": "Diya Patel",
+          "category": "Admission Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "employeeNo": "AI-2026-0002",
+          "subject": "Greenfield Services Admission Instructor",
+          "department": "Admission Service",
+          "title": "Admission Scholarship Review List"
+        },
+        {
+          "instructorCode": "AI-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Admission Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "employeeNo": "AI-2026-0003",
+          "subject": "BluePeak Solutions Admission Instructor",
+          "department": "Admission Review",
+          "title": "Admission Certificate Issue Queue"
+        },
+        {
+          "instructorCode": "AI-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Admission Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "employeeNo": "AI-2026-0004",
+          "subject": "MetroCare Group Admission Instructor",
+          "department": "Admission Support",
+          "title": "Admission Class 10 Science Batch"
+        },
+        {
+          "instructorCode": "AI-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Admission Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "employeeNo": "AI-2026-0005",
+          "subject": "Sunrise Associates Admission Instructor",
+          "department": "Admission Operations",
+          "title": "Admission Semester Enrollment File"
+        },
+        {
+          "instructorCode": "AI-2026-0006",
+          "name": "Isha Nair",
+          "category": "Admission Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "employeeNo": "AI-2026-0006",
+          "subject": "Vertex Admin Office Admission Instructor",
+          "department": "Admission Service",
+          "title": "Admission Scholarship Review List"
+        }
+      ]
+    },
+    {
+      "name": "AdmissionCourseBatch",
+      "plural": "Admission Course Batches",
+      "route": "/admission-course-batches",
+      "seed": [
+        {
+          "courseBatchCode": "ACB-2026-0001",
+          "name": "Class 8-A",
+          "category": "Admission Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "batchCode": "ACB-2026-0001",
+          "courseName": "Aarav Sharma",
+          "schedule": "Northstar Operations Admission Course Batche 1",
+          "title": "Admission Semester Enrollment File"
+        },
+        {
+          "courseBatchCode": "ACB-2026-0002",
+          "name": "Class 9-B",
+          "category": "Admission Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "batchCode": "ACB-2026-0002",
+          "courseName": "Diya Patel",
+          "schedule": "Greenfield Services Admission Course Batche 2",
+          "title": "Admission Scholarship Review List"
+        },
+        {
+          "courseBatchCode": "ACB-2026-0003",
+          "name": "Batch 2026",
+          "category": "Admission Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "batchCode": "ACB-2026-0003",
+          "courseName": "Rohan Mehta",
+          "schedule": "BluePeak Solutions Admission Course Batche 3",
+          "title": "Admission Certificate Issue Queue"
+        },
+        {
+          "courseBatchCode": "ACB-2026-0004",
+          "name": "Grade 10-C",
+          "category": "Admission Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "batchCode": "ACB-2026-0004",
+          "courseName": "Ananya Rao",
+          "schedule": "MetroCare Group Admission Course Batche 4",
+          "title": "Admission Class 10 Science Batch"
+        },
+        {
+          "courseBatchCode": "ACB-2026-0005",
+          "name": "Class 8-A",
+          "category": "Admission Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "batchCode": "ACB-2026-0005",
+          "courseName": "Kabir Singh",
+          "schedule": "Sunrise Associates Admission Course Batche 5",
+          "title": "Admission Semester Enrollment File"
+        },
+        {
+          "courseBatchCode": "ACB-2026-0006",
+          "name": "Class 9-B",
+          "category": "Admission Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "batchCode": "ACB-2026-0006",
+          "courseName": "Isha Nair",
+          "schedule": "Vertex Admin Office Admission Course Batche 6",
+          "title": "Admission Scholarship Review List"
+        }
+      ]
+    },
+    {
+      "name": "AdmissionAssessment",
+      "plural": "Admission Assessments",
+      "route": "/admission-assessments",
+      "seed": [
+        {
+          "assessmentCode": "AA-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Admission Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "assessmentNo": "AA-2026-0001",
+          "assessmentType": "Admission Operations",
+          "marks": "Northstar Operations Admission Assessment 1",
+          "title": "Admission Semester Enrollment File"
+        },
+        {
+          "assessmentCode": "AA-2026-0002",
+          "name": "Diya Patel",
+          "category": "Admission Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "assessmentNo": "AA-2026-0002",
+          "assessmentType": "Admission Service",
+          "marks": "Greenfield Services Admission Assessment 2",
+          "title": "Admission Scholarship Review List"
+        },
+        {
+          "assessmentCode": "AA-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Admission Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "assessmentNo": "AA-2026-0003",
+          "assessmentType": "Admission Review",
+          "marks": "BluePeak Solutions Admission Assessment 3",
+          "title": "Admission Certificate Issue Queue"
+        },
+        {
+          "assessmentCode": "AA-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Admission Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "assessmentNo": "AA-2026-0004",
+          "assessmentType": "Admission Support",
+          "marks": "MetroCare Group Admission Assessment 4",
+          "title": "Admission Class 10 Science Batch"
+        },
+        {
+          "assessmentCode": "AA-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Admission Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "assessmentNo": "AA-2026-0005",
+          "assessmentType": "Admission Operations",
+          "marks": "Sunrise Associates Admission Assessment 5",
+          "title": "Admission Semester Enrollment File"
+        },
+        {
+          "assessmentCode": "AA-2026-0006",
+          "name": "Isha Nair",
+          "category": "Admission Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "assessmentNo": "AA-2026-0006",
+          "assessmentType": "Admission Service",
+          "marks": "Vertex Admin Office Admission Assessment 6",
+          "title": "Admission Scholarship Review List"
+        }
+      ]
+    },
+    {
+      "name": "AdmissionFeeLedger",
+      "plural": "Admission Fee Ledgers",
+      "route": "/admission-fee-ledgers",
+      "seed": [
+        {
+          "feeLedgerCode": "AFL-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Admission Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "receiptNo": "AFL-2026-0001",
+          "amount": 1250,
+          "paymentStatus": "Active",
+          "title": "Admission Semester Enrollment File"
+        },
+        {
+          "feeLedgerCode": "AFL-2026-0002",
+          "name": "Diya Patel",
+          "category": "Admission Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "receiptNo": "AFL-2026-0002",
+          "amount": 2500,
+          "paymentStatus": "Pending Review",
+          "title": "Admission Scholarship Review List"
+        },
+        {
+          "feeLedgerCode": "AFL-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Admission Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "receiptNo": "AFL-2026-0003",
+          "amount": 3750,
+          "paymentStatus": "Approved",
+          "title": "Admission Certificate Issue Queue"
+        },
+        {
+          "feeLedgerCode": "AFL-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Admission Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "receiptNo": "AFL-2026-0004",
+          "amount": 5000,
+          "paymentStatus": "In Progress",
+          "title": "Admission Class 10 Science Batch"
+        },
+        {
+          "feeLedgerCode": "AFL-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Admission Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "receiptNo": "AFL-2026-0005",
+          "amount": 6250,
+          "paymentStatus": "Closed",
+          "title": "Admission Semester Enrollment File"
+        },
+        {
+          "feeLedgerCode": "AFL-2026-0006",
+          "name": "Isha Nair",
+          "category": "Admission Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "receiptNo": "AFL-2026-0006",
+          "amount": 7500,
+          "paymentStatus": "Escalated",
+          "title": "Admission Scholarship Review List"
+        }
+      ]
+    }
+  ]
+}
